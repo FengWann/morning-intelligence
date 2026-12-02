@@ -1,0 +1,186 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-02.md",
+  "date": "2026-12-02",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-us-trusted-ai-centres",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-singapore-ai-data-centre-standard-6595496"
+        }
+      ],
+      "summary": "美方谈及可信 AI 数据中心标准",
+      "title": "美方谈及可信 AI 数据中心标准"
+    },
+    {
+      "confidence": "medium",
+      "id": "nvidia-congress-information-response",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+        }
+      ],
+      "summary": "黄仁勋回应美国国会质询",
+      "title": "黄仁勋回应美国国会质询"
+    },
+    {
+      "confidence": "high",
+      "id": "ford-cologne-planned-production-exit",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+        }
+      ],
+      "summary": "福特计划结束科隆整车生产",
+      "title": "福特计划结束科隆整车生产"
+    }
+  ],
+  "generated_at": "2026-12-02T08:05:50.350599+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "对照最近 7 个有效日，11 月 28 日简报记录的是新加坡政府核实发货消息、审查监管流程。今天新增的是美方公开提出标准合作的可能。30 日与现有较长窗口用于核对背景，未据此判断加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "表态未附正式标准或获批名单。国会质询本身不证明发生泄露。"
+      ],
+      "event_ids": [
+        "sg-us-trusted-ai-centres",
+        "nvidia-congress-information-response"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-us-trusted-ai-centres",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/world/us-singapore-ai-data-centre-standard-6595496"
+        },
+        {
+          "event_id": "nvidia-congress-information-response",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+        }
+      ],
+      "id": "theme_5e1a9c3d7b204f68",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "新加坡数据中心",
+            "芯片供应商",
+            "云服务客户"
+          ],
+          "cause_zh": "归因：美国官员肯定新加坡对出口管制的合作。黄仁勋称他不认为自己向被指涉的人士提供了敏感信息。",
+          "confidence": "medium",
+          "effect_zh": "影响取决于后续执行安排。",
+          "evidence_event_ids": [
+            "sg-us-trusted-ai-centres",
+            "nvidia-congress-information-response"
+          ],
+          "mechanism_zh": "推断：监管部门关注接触权限与最终用途。如果可信标准把这些要求落实为审查条件，运营商可能需要提供可核对的访问和交付记录。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "AI/Technology"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-us-trusted-ai-centres",
+            "nvidia-congress-information-response"
+          ],
+          "problem_zh": "企业需要知道哪些运营记录可作为许可与客户审查证据。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "新加坡数据中心",
+            "芯片供应商",
+            "云服务客户"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-02",
+      "score": 84,
+      "score_rationale_zh": "本地相关性与合规传导机制明确。正式规则缺失，且主要表态只有一条证据链。",
+      "thesis_zh": "美方官员表示新加坡可以参与塑造可信 AI 数据中心标准。出口管制合作开始涉及如何定义可信运营，但这项表态尚未改变企业的许可条件。",
+      "title_zh": "新加坡获得参与可信 AI 数据中心标准制定的积极信号",
+      "uncertainties_zh": [
+        "单一来源警告：可信标准表态依据 CNA 报道。BBC 报道的是另一项事件，不构成对该表态的交叉验证。"
+      ]
+    },
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "今天可确认的新节点是具体工厂的退出计划。现有历史不足以判断欧洲车厂退出是否加速。",
+      "confidence": "high",
+      "counter_evidence_zh": [
+        "单一工厂的安排无法说明全行业走向。受影响岗位数也不能直接当作裁员人数。"
+      ],
+      "event_ids": [
+        "ford-cologne-planned-production-exit"
+      ],
+      "evidence": [
+        {
+          "event_id": "ford-cologne-planned-production-exit",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko"
+        },
+        {
+          "event_id": "ford-cologne-planned-production-exit",
+          "source_name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+        }
+      ],
+      "id": "theme_a159d62fb184fee3",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "科隆工厂员工",
+            "供应商",
+            "当地政府"
+          ],
+          "cause_zh": "事实：两家媒体报道福特的计划。归因：BBC 报道福特看不到工厂盈利的路径，CNBC 报道约 2300 个岗位受影响。",
+          "confidence": "high",
+          "effect_zh": "影响取决于后续执行安排。",
+          "evidence_event_ids": [
+            "ford-cologne-planned-production-exit"
+          ],
+          "mechanism_zh": "推断：产量无法覆盖固定成本时，车企可能退出整车生产。订单下降会沿供应链传导到本地零部件和物流企业。"
+        }
+      ],
+      "lanes": [
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "ford-cologne-planned-production-exit"
+          ],
+          "problem_zh": "供应商需要区分已确定的停产安排和仍待谈判的订单过渡。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "科隆工厂员工",
+            "供应商",
+            "当地政府"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-02",
+      "score": 82,
+      "score_rationale_zh": "停产计划有具体运营影响。推断范围限于该厂及其供应链。",
+      "thesis_zh": "福特计划结束科隆整车生产，说明现有电动车产线的投资并不能保证工厂继续运营。",
+      "title_zh": "单事件分析 · 福特科隆停产计划把电动车工厂的盈利压力变成具体产能调整",
+      "uncertainties_zh": [
+        "执行时间、劳资方案和供应替代安排仍待确认。两篇报道按同一公司决策计为一个事件。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新加坡获美方释放可信数据中心标准合作信号。福特计划结束科隆整车生产。机会雷达暂无足够证据。",
+  "status": "partial"
+}
