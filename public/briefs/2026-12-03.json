@@ -1,0 +1,156 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-03.md",
+  "date": "2026-12-03",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "cti-editorial-response",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/cti-news-removes-video-cna-verify-investigation-6598751"
+        }
+      ],
+      "summary": "据 CNA 报道，中天新闻撤下一段视频，并表示已经要求制作团队在拟定标题时更谨慎地区分事实报道与专家评论。",
+      "title": "中天撤下一段视频，编辑流程审查的效果仍待观察"
+    },
+    {
+      "confidence": "medium",
+      "id": "rts-woodlands-station-preview",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/rts-link-woodlands-north-station-johor-bahru-singapore-first-look-6598781"
+        }
+      ],
+      "summary": "CNA 报道兀兰北站内部首次向媒体展示，预计 2027 年 2 月开始载客。",
+      "title": "新柔捷运公布兀兰北站内部进展，跨境通勤仍需等到载客"
+    }
+  ],
+  "generated_at": "2026-12-03T07:59:54.006568+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "最近 7 个有效日内，11 月 30 日简报记录的是 CNA 的调查结果。新增证据是被调查方采取撤片行动并回应编辑流程问题。两篇报道来自同一媒体系列，按一条报道链处理。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "撤下一段视频只涉及个案，无法据此推断其他内容已经得到复核。"
+      ],
+      "event_ids": [
+        "cti-editorial-response"
+      ],
+      "evidence": [
+        {
+          "event_id": "cti-editorial-response",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/cti-news-removes-video-cna-verify-investigation-6598751"
+        }
+      ],
+      "id": "theme_9d2a6e1c5b704f83",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "新闻编辑",
+            "视频制作团队",
+            "华语受众"
+          ],
+          "cause_zh": "据 CNA 报道，中天新闻撤下一段视频，并表示已经要求制作团队在拟定标题时更谨慎地区分事实报道与专家评论。",
+          "confidence": "medium",
+          "effect_zh": "实际影响取决于后续执行。",
+          "evidence_event_ids": [
+            "cti-editorial-response"
+          ],
+          "mechanism_zh": "推断：把事实与评论的区分提前到标题审核，可减少观众只看标题时误读的风险。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "cti-editorial-response"
+          ],
+          "problem_zh": "标题审核需要保留事实依据与评论归属，便于复核与纠错。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "新闻编辑",
+            "视频制作团队",
+            "华语受众"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-03",
+      "score": 82,
+      "score_rationale_zh": "撤片和流程回应构成可观察进展，覆盖范围及成效仍待核验。",
+      "thesis_zh": "据 CNA 报道，中天新闻撤下一段视频，并表示已经要求制作团队在拟定标题时更谨慎地区分事实报道与专家评论。",
+      "title_zh": "单事件分析 · 中天撤下一段视频，编辑流程审查的效果仍待观察",
+      "uncertainties_zh": [
+        "政治与媒体争议单一来源警告：目前依据 CNA 转述的中天声明，后续执行缺少独立核验。"
+      ]
+    },
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "历史简报已有新柔捷运项目记录，本轮新增的是兀兰北站内部展示。现有证据不足以比较工程进度是否加快。 私有运行记录最多提供 68 个有效日，较长窗口按可用天数理解。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "开放展示无法代表系统已具备载客条件，报道日期仍为预期。"
+      ],
+      "event_ids": [
+        "rts-woodlands-station-preview"
+      ],
+      "evidence": [
+        {
+          "event_id": "rts-woodlands-station-preview",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/rts-link-woodlands-north-station-johor-bahru-singapore-first-look-6598781"
+        }
+      ],
+      "id": "theme_7135fae82c60b49d",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "新柔跨境通勤者",
+            "车站运营方",
+            "接驳服务商"
+          ],
+          "cause_zh": "CNA 报道兀兰北站内部首次向媒体展示，预计 2027 年 2 月开始载客。",
+          "confidence": "medium",
+          "effect_zh": "实际影响取决于后续执行。",
+          "evidence_event_ids": [
+            "rts-woodlands-station-preview"
+          ],
+          "mechanism_zh": "推断：开通后，实际通勤收益取决于列车、通关和接驳能否协同。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "rts-woodlands-station-preview"
+          ],
+          "problem_zh": "通勤者仍需要可比较的门到门时间和接驳信息。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "新柔跨境通勤者",
+            "车站运营方",
+            "接驳服务商"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-03",
+      "score": 78,
+      "score_rationale_zh": "本地运营节点具体，但实际服务数据尚未产生。",
+      "thesis_zh": "CNA 报道兀兰北站内部首次向媒体展示，预计 2027 年 2 月开始载客。",
+      "title_zh": "单事件分析 · 新柔捷运公布兀兰北站内部进展，跨境通勤仍需等到载客",
+      "uncertainties_zh": [
+        "服务班次、通关实测时间及实际开通日期仍待确认。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "中天撤下一段视频并回应编辑流程问题，新柔捷运展示兀兰北站内部。今日机会证据不足。",
+  "status": "partial"
+}
