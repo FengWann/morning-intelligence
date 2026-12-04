@@ -1,0 +1,158 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-04.md",
+  "date": "2026-12-04",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-financial-cyber-service-continuity",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/mas-uob-kay-hian-azalea-cybersecurity-financial-institution-6602616"
+        }
+      ],
+      "summary": "据 CNA 报道，新加坡金融管理局表示，UOB Kay Hian 和 Azalea 均确认客户资产安全，业务正常运作。",
+      "title": "两家新加坡金融机构发生网络安全事件，业务据报维持正常"
+    },
+    {
+      "confidence": "medium",
+      "id": "vsip-next-phase-manufacturing-digital",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-vietnam-industrial-park-vsip-2-pm-lawrence-wong-6602486"
+        }
+      ],
+      "summary": "据 CNA 报道，黄循财在越南谈及两国工业园合作的下一阶段，提出面向先进制造和数字经济寻找新机会。",
+      "title": "新越工业园合作将先进制造和数字经济列为下一阶段重点"
+    }
+  ],
+  "generated_at": "2026-12-04T08:06:15.016008+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "近 7 个有效日内，加纳的支付服务中断曾伴随临时交易限额。本次新加坡通报给出了不同的运营结果，两起事件的严重程度无法直接比较。 较长窗口最多有 69 个有效日。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "机构确认资产安全和正常运营，暂没有依据推断资金损失或业务暂停。"
+      ],
+      "event_ids": [
+        "sg-financial-cyber-service-continuity"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-financial-cyber-service-continuity",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/mas-uob-kay-hian-azalea-cybersecurity-financial-institution-6602616"
+        }
+      ],
+      "id": "theme_5bc6811bca544bf2",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "金融机构",
+            "客户",
+            "监管部门"
+          ],
+          "cause_zh": "据 CNA 报道，新加坡金融管理局表示，UOB Kay Hian 和 Azalea 均确认客户资产安全，业务正常运作。",
+          "confidence": "medium",
+          "effect_zh": "实际影响仍需后续数据确认。",
+          "evidence_event_ids": [
+            "sg-financial-cyber-service-continuity"
+          ],
+          "mechanism_zh": "推断：事件处置需要分别核实资产、数据和服务状态。业务持续运行有助于维持客户日常操作。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "AI/Technology"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-financial-cyber-service-continuity"
+          ],
+          "problem_zh": "事件通报需让客户区分资产安全、数据影响和服务可用性。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "金融机构",
+            "客户",
+            "监管部门"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-04",
+      "score": 84,
+      "score_rationale_zh": "本地相关性高，监管转述给出了资产和服务状态，事件细节仍有限。",
+      "thesis_zh": "据 CNA 报道，新加坡金融管理局表示，UOB Kay Hian 和 Azalea 均确认客户资产安全，业务正常运作。",
+      "title_zh": "单事件分析 · 两家新加坡金融机构发生网络安全事件，业务据报维持正常",
+      "uncertainties_zh": [
+        "事件范围及数据影响仍待核实。两家机构的状态来自同一监管转述链。"
+      ]
+    },
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "本轮新增的是下一阶段的公开方向。现有有效日记录不足以量化相关领域的项目增长。 较长窗口最多有 69 个有效日。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "既有园区规模无法证明新一轮先进制造项目已签约。"
+      ],
+      "event_ids": [
+        "vsip-next-phase-manufacturing-digital"
+      ],
+      "evidence": [
+        {
+          "event_id": "vsip-next-phase-manufacturing-digital",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-vietnam-industrial-park-vsip-2-pm-lawrence-wong-6602486"
+        }
+      ],
+      "id": "theme_782e30bf9b4ad101",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "工业园开发商",
+            "制造企业",
+            "当地供应商"
+          ],
+          "cause_zh": "据 CNA 报道，黄循财在越南谈及两国工业园合作的下一阶段，提出面向先进制造和数字经济寻找新机会。",
+          "confidence": "medium",
+          "effect_zh": "实际影响仍需后续数据确认。",
+          "evidence_event_ids": [
+            "vsip-next-phase-manufacturing-digital"
+          ],
+          "mechanism_zh": "推断：若方向落实为项目，园区需配套生产设施、数字连接和人才培训，才能支持新租户落地。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "vsip-next-phase-manufacturing-digital"
+          ],
+          "problem_zh": "潜在租户需要明确新园区能力、入驻条件和建设时间。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "工业园开发商",
+            "制造企业",
+            "当地供应商"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-04",
+      "score": 80,
+      "score_rationale_zh": "本地与区域产业关联明确，证据支持方向表态，尚缺执行节点。",
+      "thesis_zh": "据 CNA 报道，黄循财在越南谈及两国工业园合作的下一阶段，提出面向先进制造和数字经济寻找新机会。",
+      "title_zh": "单事件分析 · 新越工业园合作将先进制造和数字经济列为下一阶段重点",
+      "uncertainties_zh": [
+        "单一来源警告：方向来自 CNA 转述的总理表态，具体项目与交付时间待核实。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新加坡两家金融机构在网络事件后报告业务正常，新越工业园合作提出下一阶段重点。覆盖限于已核对的公开报道，机会证据不足。",
+  "status": "partial"
+}
