@@ -1,0 +1,160 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-05.md",
+  "date": "2026-12-05",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "imda-starhub-m1-consultation",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/m1-starhub-merger-low-cost-plans-merger-6605061"
+        }
+      ],
+      "summary": "据 CNA 引述 IMDA 公开文件，两家运营商承诺合并后一年维持指定低价套餐，存量合约维持原价至到期。IMDA 已就合并征求公众意见。",
+      "title": "StarHub 与 M1 的保价承诺有明确范围，合并竞争审查仍在进行"
+    },
+    {
+      "confidence": "medium",
+      "id": "sg-indonesia-power-quoted-price",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/meti-indonesia-electricity-energy-import-bahlil-27-cents-kwh-6604956"
+        }
+      ],
+      "summary": "据 CNA 报道，新加坡贸工部表示，以每千瓦时 27 美分的提议价格进口印尼电力的可能性较低。该报价未计入电力送抵新加坡后输送给终端用户的成本。",
+      "title": "新加坡将送达成本列为评估印尼进口电力报价的门槛"
+    }
+  ],
+  "generated_at": "2026-12-05T08:03:27.509996+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "近 30 个有效日内，11 月 25 日简报记录的是交易提案及竞争顾虑。本轮新增可核对的套餐承诺和公众征询，源于同一交易的实质进展。 比较窗口为最近 7 日、30 日和现有全部 70 个有效日。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "交易仍待批准，指定套餐之外的价格走势没有定论。"
+      ],
+      "event_ids": [
+        "imda-starhub-m1-consultation"
+      ],
+      "evidence": [
+        {
+          "event_id": "imda-starhub-m1-consultation",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/m1-starhub-merger-low-cost-plans-merger-6605061"
+        }
+      ],
+      "id": "theme_8a2d6f1c4b705e93",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "移动通信用户",
+            "宽带用户",
+            "电信运营商",
+            "IMDA"
+          ],
+          "cause_zh": "据 CNA 引述 IMDA 公开文件，两家运营商承诺合并后一年维持指定低价套餐，存量合约维持原价至到期。IMDA 已就合并征求公众意见。",
+          "confidence": "medium",
+          "effect_zh": "消费者需要核对自己的套餐是否在承诺范围内，及保护何时到期。",
+          "evidence_event_ids": [
+            "imda-starhub-m1-consultation"
+          ],
+          "mechanism_zh": "推断：保价缓冲部分客户的过渡成本。若交易完成，产品竞争还会取决于促销、流量额度和合约期限。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "imda-starhub-m1-consultation"
+          ],
+          "problem_zh": "消费者需要核对自己的套餐是否在承诺范围内，及保护何时到期。",
+          "type": "market",
+          "who_has_it_zh": [
+            "移动通信用户",
+            "宽带用户",
+            "电信运营商",
+            "IMDA"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-05",
+      "score": 87,
+      "score_rationale_zh": "生效条件和征询程序具体，对本地消费者影响直接。",
+      "thesis_zh": "据 CNA 引述 IMDA 公开文件，两家运营商承诺合并后一年维持指定低价套餐，存量合约维持原价至到期。IMDA 已就合并征求公众意见。",
+      "title_zh": "单事件分析 · StarHub 与 M1 的保价承诺有明确范围，合并竞争审查仍在进行",
+      "uncertainties_zh": [
+        "当前细节来自 CNA 引述的申请和征询文件，合并条件和一年后定价待观察。"
+      ]
+    },
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "较长历史中，10 月 26 日记录的是印尼天然气供给变化。本轮涉及另一种商品和机制，即跨境电力采购报价的可比性。现有历史不足以识别电力谈判趋势。 比较窗口为最近 7 日、30 日和现有全部 70 个有效日。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "贸工部仍表示有意进口区域低碳电力，后续报价和交付方案可能变化。"
+      ],
+      "event_ids": [
+        "sg-indonesia-power-quoted-price"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-indonesia-power-quoted-price",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/meti-indonesia-electricity-energy-import-bahlil-27-cents-kwh-6604956"
+        }
+      ],
+      "id": "theme_39beb968a13f4012",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "新加坡电力买方",
+            "区域发电商",
+            "输电项目方"
+          ],
+          "cause_zh": "据 CNA 报道，新加坡贸工部表示，以每千瓦时 27 美分的提议价格进口印尼电力的可能性较低。该报价未计入电力送抵新加坡后输送给终端用户的成本。",
+          "confidence": "medium",
+          "effect_zh": "买方需要在相同交付边界下比较电价及输电费用。",
+          "evidence_event_ids": [
+            "sg-indonesia-power-quoted-price"
+          ],
+          "mechanism_zh": "推断：输电成本可能扩大进口电力与本地供电的价格差距，影响买方接受报价和项目推进。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-indonesia-power-quoted-price"
+          ],
+          "problem_zh": "买方需要在相同交付边界下比较电价及输电费用。",
+          "type": "market",
+          "who_has_it_zh": [
+            "新加坡电力买方",
+            "区域发电商",
+            "输电项目方"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-05",
+      "score": 82,
+      "score_rationale_zh": "报价口径清楚且影响采购判断，尚无签约或取消决定。",
+      "thesis_zh": "据 CNA 报道，新加坡贸工部表示，以每千瓦时 27 美分的提议价格进口印尼电力的可能性较低。该报价未计入电力送抵新加坡后输送给终端用户的成本。",
+      "title_zh": "单事件分析 · 新加坡将送达成本列为评估印尼进口电力报价的门槛",
+      "uncertainties_zh": [
+        "单一来源警告：报价及两方表态目前据 CNA 报道，提议价格与最终合约仍有距离。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "GDELT 限流。电信合并进入公开征询，印尼电力报价面临到户成本门槛。暂无足够证据提出机会假设。",
+  "status": "partial"
+}
