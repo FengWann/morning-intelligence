@@ -1,0 +1,158 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-07.md",
+  "date": "2026-12-07",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "ichange-service-restoration",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/ichange-card-services-cybersecurity-payments-6609166"
+        }
+      ],
+      "summary": "据 CNA 引述 Intraco 公告，iChange 在网络事件后恢复应用、钱包与汇款，正与合作方协调恢复支付卡服务。",
+      "title": "iChange 已恢复钱包与汇款，支付卡仍停用"
+    },
+    {
+      "confidence": "medium",
+      "id": "erp2-obu-installation-gap",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/lta-erp-2-obu-8000-vehicles-6608666"
+        }
+      ],
+      "summary": "据 CNA 引述陆路交通管理局，截至 12 月 1 日约 99% 的合资格本地注册车辆已安装车载设备，约八千辆尚未安装。系统定于 2027 年 1 月 1 日切换。",
+      "title": "ERP 2 切换前约八千辆车仍待安装设备"
+    }
+  ],
+  "generated_at": "2026-12-07T14:39:29.881176+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "最近 7 个有效日已有两家新加坡金融机构维持运营和加纳交易限额的不同案例。本轮新增的是一个机构分阶段恢复服务的证据。 7、30 日与可用的 71 个有效日记录不足以衡量加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "已恢复部分服务，停用范围较最初缩小。"
+      ],
+      "event_ids": [
+        "ichange-service-restoration"
+      ],
+      "evidence": [
+        {
+          "event_id": "ichange-service-restoration",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/ichange-card-services-cybersecurity-payments-6609166"
+        }
+      ],
+      "id": "theme_4b7df8a917ca501e",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "客户",
+            "支付运营团队",
+            "支付处理伙伴"
+          ],
+          "cause_zh": "据 CNA 引述 Intraco 公告，iChange 在网络事件后恢复应用、钱包与汇款，正与合作方协调恢复支付卡服务。",
+          "confidence": "medium",
+          "effect_zh": "需要明确告知客户每项功能的恢复状态。",
+          "evidence_event_ids": [
+            "ichange-service-restoration"
+          ],
+          "mechanism_zh": "推断：支付卡恢复依赖合作方，客户仍可能需要备用支付方式。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "ichange-service-restoration"
+          ],
+          "problem_zh": "需要明确告知客户每项功能的恢复状态。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "客户",
+            "支付运营团队",
+            "支付处理伙伴"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-07",
+      "score": 86,
+      "score_rationale_zh": "本地运营影响具体，有可核对的状态变化，后续执行仍待确认。",
+      "thesis_zh": "据 CNA 引述 Intraco 公告，iChange 在网络事件后恢复应用、钱包与汇款，正与合作方协调恢复支付卡服务。",
+      "title_zh": "单事件分析 · iChange 已恢复钱包与汇款，支付卡仍停用",
+      "uncertainties_zh": [
+        "数据是否被访问及卡服务恢复日期未知。证据来自同一公司公告。"
+      ]
+    },
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "与此前道路标识和收费设施准备相比，本轮新增了车辆安装缺口数据。 7、30 日与可用的 71 个有效日记录不足以衡量加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "安装率约 99%，目前无证据表明安装点已经拥堵。"
+      ],
+      "event_ids": [
+        "erp2-obu-installation-gap"
+      ],
+      "evidence": [
+        {
+          "event_id": "erp2-obu-installation-gap",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/lta-erp-2-obu-8000-vehicles-6608666"
+        }
+      ],
+      "id": "theme_a210f43d8e9bc715",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "车主",
+            "车队",
+            "安装点"
+          ],
+          "cause_zh": "据 CNA 引述陆路交通管理局，截至 12 月 1 日约 99% 的合资格本地注册车辆已安装车载设备，约八千辆尚未安装。系统定于 2027 年 1 月 1 日切换。",
+          "confidence": "medium",
+          "effect_zh": "车队需核对未安装车辆和预约进度。",
+          "evidence_event_ids": [
+            "erp2-obu-installation-gap"
+          ],
+          "mechanism_zh": "推断：若剩余车主集中预约，可能出现排期压力。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "erp2-obu-installation-gap"
+          ],
+          "problem_zh": "车队需核对未安装车辆和预约进度。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "车主",
+            "车队",
+            "安装点"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-07",
+      "score": 80,
+      "score_rationale_zh": "本地运营影响具体，有可核对的状态变化，后续执行仍待确认。",
+      "thesis_zh": "据 CNA 引述陆路交通管理局，截至 12 月 1 日约 99% 的合资格本地注册车辆已安装车载设备，约八千辆尚未安装。系统定于 2027 年 1 月 1 日切换。",
+      "title_zh": "单事件分析 · ERP 2 切换前约八千辆车仍待安装设备",
+      "uncertainties_zh": [
+        "预约量与安装容量未获核实。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "iChange 已恢复钱包与汇款，支付卡仍停用。ERP 2 切换前约八千辆车待安装设备。GDELT 限流，机会证据不足。",
+  "status": "partial"
+}
