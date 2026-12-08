@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-08.md",
+  "date": "2026-12-08",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-forfeited-assets-disposal-cost",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/money-laundering-seized-assets-maintenance-cost-auctions-6609706"
+        }
+      ],
+      "summary": "CNA 引述警方称，2023 至 2025 财年维持和管理涉案资产共花费 910 万新元，涵盖房产、车辆及奢侈品。CNA 统计，约 70 套推出拍卖的房产中有 5 套在拍卖环节成交。",
+      "title": "新加坡没收资产的处置难点转向成交速度与持有成本"
+    }
+  ],
+  "generated_at": "2026-12-08T08:06:16.234343+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "此前公开报道记录了首轮拍卖。本轮新增跨三个月的拍卖成交观察及多年度管理支出。私有运行记录有 72 个有效日，7 日、30 日与可用长窗口均缺少同口径的逐期支出及成交序列。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "部分资产经私下协商成交，拍卖成交数未覆盖全部销售。"
+      ],
+      "event_ids": [
+        "sg-forfeited-assets-disposal-cost"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-forfeited-assets-disposal-cost",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/money-laundering-seized-assets-maintenance-cost-auctions-6609706"
+        }
+      ],
+      "id": "theme_ba92c1f047ead618",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "清算机构",
+            "负责资产处置的公共部门",
+            "潜在买家"
+          ],
+          "cause_zh": "拍卖成交有限，部分房产继续持有。",
+          "confidence": "medium",
+          "effect_zh": "清算方需比较不同渠道的净回收额与时间。",
+          "evidence_event_ids": [
+            "sg-forfeited-assets-disposal-cost"
+          ],
+          "mechanism_zh": "推断：等待可能增加维护费用，而加快出售可能要求接受更低报价。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-forfeited-assets-disposal-cost"
+          ],
+          "problem_zh": "需要按资产区分持有成本与不同出售渠道的净回收预期。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "清算机构",
+            "负责资产处置的公共部门",
+            "潜在买家"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-08",
+      "score": 84,
+      "score_rationale_zh": "支出有警方归因，成交有直接报道，处置机制可解释。缺少资产级数据，无法估算最优出售时间。",
+      "thesis_zh": "CNA 引述警方称，2023 至 2025 财年维持和管理涉案资产共花费 910 万新元，涵盖房产、车辆及奢侈品。CNA 统计，约 70 套推出拍卖的房产中有 5 套在拍卖环节成交。",
+      "title_zh": "单事件分析 · 新加坡没收资产的处置难点转向成交速度与持有成本",
+      "uncertainties_zh": [
+        "单一报道链。公开数字未按房产拆分，私下成交总数未知。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "没收资产拍卖成交有限，持有成本成为处置决策的一部分。GDELT 限流，今日暂无足够证据提出机会假设。",
+  "status": "partial"
+}
