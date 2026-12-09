@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-09.md",
+  "date": "2026-12-09",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-last-mile-parcel-capacity",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/overseas-shopping-cross-border-parcels-singapore-logistics-6635841"
+        }
+      ],
+      "summary": "据 CNA 报道，SingPost 称目前处理的电商包裹中约六成来自海外平台，公司正在设法让末端配送能力跟上分拣能力。",
+      "title": "跨境包裹增长让新加坡物流商更关注末端运力"
+    }
+  ],
+  "generated_at": "2026-12-09T08:04:48.938367+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "报道补充了多家企业的运营观察。最近 7、30 及可用的 73 个有效日没有同口径的跨境件量与末端容量序列。各家公司口径不同，不能相加或据此判断行业加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "J&T 表示跨境平台增长迄今对其容量规划等影响有限。"
+      ],
+      "event_ids": [
+        "sg-last-mile-parcel-capacity"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-last-mile-parcel-capacity",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/overseas-shopping-cross-border-parcels-singapore-logistics-6635841"
+        }
+      ],
+      "id": "theme_4af8b2c6d10e7395",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "包裹配送商",
+            "跨境电商平台",
+            "收件人"
+          ],
+          "cause_zh": "海外平台经本地物流商完成末端交付。",
+          "confidence": "medium",
+          "effect_zh": "旺季能否按时交付取决于两段运力如何匹配。",
+          "evidence_event_ids": [
+            "sg-last-mile-parcel-capacity"
+          ],
+          "mechanism_zh": "推断：分拣扩容后，若司机班次与站点吞吐跟不上，分完的包裹可能在交付前积压。"
+        }
+      ],
+      "lanes": [
+        "Business",
+        "Singapore/Asia"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-last-mile-parcel-capacity"
+          ],
+          "problem_zh": "运营商需要让分拣出库量与次日可用配送容量匹配。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "包裹配送商",
+            "跨境电商平台",
+            "收件人"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-09",
+      "score": 84,
+      "score_rationale_zh": "运营方明确指出两段运力的匹配问题，对本地物流相关性高，实际积压程度待核实。",
+      "thesis_zh": "据 CNA 报道，SingPost 称目前处理的电商包裹中约六成来自海外平台，公司正在设法让末端配送能力跟上分拣能力。",
+      "title_zh": "单事件分析 · 跨境包裹增长让新加坡物流商更关注末端运力",
+      "uncertainties_zh": [
+        "尚无各家延误率、峰值运力缺口或淡季对照数据。企业陈述来自同一篇采访报道。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新加坡跨境包裹增长凸显分拣与末端配送之间的运力匹配问题。GDELT 限流。今日暂无足够证据提出机会假设。",
+  "status": "partial"
+}
