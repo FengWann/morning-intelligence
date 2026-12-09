@@ -1,0 +1,165 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-10.md",
+  "date": "2026-12-10",
+  "events": [
+    {
+      "confidence": "high",
+      "id": "fed-december-rate-hike",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+        }
+      ],
+      "summary": "美联储将联邦基金利率目标区间上调 25 个基点至 4% 至 4.25%。委员会称通胀仍偏高，国内支出保持韧性。",
+      "title": "美联储加息令美元融资面临更高政策利率"
+    },
+    {
+      "confidence": "medium",
+      "id": "sg-smart-glasses-review",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/mha-mddi-smart-ai-glasses-misuse-regulations-privacy-voyeurism-6647326"
+        }
+      ],
+      "summary": "据 CNA 报道，新加坡将评估智能眼镜引发的隐私问题。现行法律已覆盖偷窥和骚扰等行为，教育机构也在防范可穿戴设备被用于考试作弊。",
+      "title": "新加坡将检视智能眼镜的监管框架"
+    }
+  ],
+  "generated_at": "2026-12-10T07:58:05.624393+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "turning",
+      "change_summary_zh": "此前历史中有融资压力的讨论。本次可直接核对的变化是政策目标区间比会前提高 25 个基点。 历史窗口为 7、30 和可用的 74 个有效日。",
+      "confidence": "high",
+      "counter_evidence_zh": [
+        "美联储称经济活动仍强劲，单次加息无法确定增长将放缓。"
+      ],
+      "event_ids": [
+        "fed-december-rate-hike"
+      ],
+      "evidence": [
+        {
+          "event_id": "fed-december-rate-hike",
+          "source_name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "event_id": "fed-december-rate-hike",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+        }
+      ],
+      "id": "theme_1a83d56bc2e749f0",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "美元借款方",
+            "银行",
+            "亚洲出口企业"
+          ],
+          "cause_zh": "美联储将联邦基金利率目标区间上调 25 个基点至 4% 至 4.25%。委员会称通胀仍偏高，国内支出保持韧性。",
+          "confidence": "medium",
+          "effect_zh": "财务团队需要区分浮息敞口和已锁定利率的债务。",
+          "evidence_event_ids": [
+            "fed-december-rate-hike"
+          ],
+          "mechanism_zh": "推断：美元浮息融资和到期再融资可能受到更高基准利率影响，具体成本也取决于信用利差。"
+        }
+      ],
+      "lanes": [
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "fed-december-rate-hike"
+          ],
+          "problem_zh": "财务团队需要区分浮息敞口和已锁定利率的债务。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "美元借款方",
+            "银行",
+            "亚洲出口企业"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-10",
+      "score": 92,
+      "score_rationale_zh": "一手公告明确利率变动，影响范围广，未来路径仍待观察。",
+      "thesis_zh": "美联储将联邦基金利率目标区间上调 25 个基点至 4% 至 4.25%。委员会称通胀仍偏高，国内支出保持韧性。",
+      "title_zh": "单事件分析 · 美联储加息令美元融资面临更高政策利率",
+      "uncertainties_zh": [
+        "后续利率路径与市场传导幅度未定。"
+      ]
+    },
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "本次新增的是政策框架检视。近期档案缺少同口径的设备滥用统计，无法测定发生频率变化。 历史窗口为 7、30 和可用的 74 个有效日。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "现行法律已经覆盖部分具体伤害行为。"
+      ],
+      "event_ids": [
+        "sg-smart-glasses-review"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-smart-glasses-review",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/mha-mddi-smart-ai-glasses-misuse-regulations-privacy-voyeurism-6647326"
+        }
+      ],
+      "id": "theme_217be409cf836ad5",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "学校",
+            "场所管理方",
+            "佩戴者"
+          ],
+          "cause_zh": "据 CNA 报道，新加坡将评估智能眼镜引发的隐私问题。现行法律已覆盖偷窥和骚扰等行为，教育机构也在防范可穿戴设备被用于考试作弊。",
+          "confidence": "medium",
+          "effect_zh": "机构需要可执行的设备使用规范。",
+          "evidence_event_ids": [
+            "sg-smart-glasses-review"
+          ],
+          "mechanism_zh": "推断：摄录功能嵌入常戴设备后，场所管理方可能需要明确哪些场景应限制使用、如何告知使用者。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-smart-glasses-review"
+          ],
+          "problem_zh": "机构需要可执行的设备使用规范。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "学校",
+            "场所管理方",
+            "佩戴者"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-10",
+      "score": 83,
+      "score_rationale_zh": "本地运营相关性较高，处于政策检视阶段。",
+      "thesis_zh": "据 CNA 报道，新加坡将评估智能眼镜引发的隐私问题。现行法律已覆盖偷窥和骚扰等行为，教育机构也在防范可穿戴设备被用于考试作弊。",
+      "title_zh": "单事件分析 · 新加坡将检视智能眼镜的监管框架",
+      "uncertainties_zh": [
+        "审查结果、适用范围和实施时间未知，报道链有限。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "美联储上调政策利率，新加坡将检视智能眼镜相关规定。GDELT 限流，机会证据不足。",
+  "status": "partial"
+}
