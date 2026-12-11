@@ -1,0 +1,167 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-11.md",
+  "date": "2026-12-11",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "changi-booking-data-breach",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+        }
+      ],
+      "summary": "据 CNA 引述樟宜机场集团，约 170 万名旅客的订票相关个人资料外泄，涉及护照资料。集团表示航班正常，信用卡或银行资料未受影响。",
+      "title": "樟宜机场订票数据外泄，航班仍正常运行"
+    },
+    {
+      "confidence": "medium",
+      "id": "sea-jurong-ai-centre-intent",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/sea-ai-data-centre-jurong-island-6689991"
+        }
+      ],
+      "summary": "据 CNA 报道，Sea 与新加坡经济发展局签署意向备忘录。Sea 计划十年投资逾 12 亿新元，项目拟提供 40 兆瓦 IT 容量，预计于 2029 年前投入运营。",
+      "title": "Sea 公布裕廊岛算力项目，实际供给取决于建设交付"
+    }
+  ],
+  "generated_at": "2026-12-11T08:00:34.144982+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "12 月 7 日简报记录支付服务分阶段恢复。本轮新事件的直接影响是旅客数据暴露，机场运营据报维持正常。两个案例的指标不同。 最近 7、30 和可用的 75 个有效日缺少同口径序列衡量加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "机场集团称没有关键机场系统受影响，航班正常。"
+      ],
+      "event_ids": [
+        "changi-booking-data-breach"
+      ],
+      "evidence": [
+        {
+          "event_id": "changi-booking-data-breach",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/changi-airport-cybersecurity-data-passport-6688226"
+        },
+        {
+          "event_id": "changi-booking-data-breach",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o"
+        }
+      ],
+      "id": "theme_2de5f9ac84a307b1",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "旅客",
+            "机场运营方",
+            "航空公司"
+          ],
+          "cause_zh": "据 CNA 引述樟宜机场集团，约 170 万名旅客的订票相关个人资料外泄，涉及护照资料。集团表示航班正常，信用卡或银行资料未受影响。",
+          "confidence": "medium",
+          "effect_zh": "旅客需要核实事件通知的来源，运营方需明确受影响数据与服务。",
+          "evidence_event_ids": [
+            "changi-booking-data-breach"
+          ],
+          "mechanism_zh": "推断：身份资料暴露可能使冒充航空公司或机场的联系更有说服力，运营方需要提供可核验的通知渠道。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "AI/Technology"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "changi-booking-data-breach"
+          ],
+          "problem_zh": "旅客需要核实事件通知的来源，运营方需明确受影响数据与服务。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "旅客",
+            "机场运营方",
+            "航空公司"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-11",
+      "score": 90,
+      "score_rationale_zh": "披露了影响规模和运营边界，与本地旅客直接相关。",
+      "thesis_zh": "据 CNA 引述樟宜机场集团，约 170 万名旅客的订票相关个人资料外泄，涉及护照资料。集团表示航班正常，信用卡或银行资料未受影响。",
+      "title_zh": "单事件分析 · 樟宜机场订票数据外泄，航班仍正常运行",
+      "uncertainties_zh": [
+        "调查仍在进行。媒体转述同一公司通报，按一条证据链处理。"
+      ]
+    },
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "12 月 2 日的相关主题是可信数据中心标准合作。本轮是另一条证据链，新增可跟踪的本地项目容量与交付计划。 最近 7、30 和可用的 75 个有效日缺少同口径序列衡量加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "意向备忘录与计划容量尚未形成可用算力。"
+      ],
+      "event_ids": [
+        "sea-jurong-ai-centre-intent"
+      ],
+      "evidence": [
+        {
+          "event_id": "sea-jurong-ai-centre-intent",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/sea-ai-data-centre-jurong-island-6689991"
+        }
+      ],
+      "id": "theme_40d7a9b281c65ef3",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "Sea",
+            "受监管企业",
+            "机电与运营供应商"
+          ],
+          "cause_zh": "据 CNA 报道，Sea 与新加坡经济发展局签署意向备忘录。Sea 计划十年投资逾 12 亿新元，项目拟提供 40 兆瓦 IT 容量，预计于 2029 年前投入运营。",
+          "confidence": "medium",
+          "effect_zh": "潜在使用方需要确认交付时间与实际可用容量。",
+          "evidence_event_ids": [
+            "sea-jurong-ai-centre-intent"
+          ],
+          "mechanism_zh": "推断：若设施交付，本地算力可承载部分需要在新加坡运行的工作负载。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "AI/Technology"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sea-jurong-ai-centre-intent"
+          ],
+          "problem_zh": "潜在使用方需要确认交付时间与实际可用容量。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "Sea",
+            "受监管企业",
+            "机电与运营供应商"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-11",
+      "score": 86,
+      "score_rationale_zh": "投资、容量和节点具体，尚待交付验证。",
+      "thesis_zh": "据 CNA 报道，Sea 与新加坡经济发展局签署意向备忘录。Sea 计划十年投资逾 12 亿新元，项目拟提供 40 兆瓦 IT 容量，预计于 2029 年前投入运营。",
+      "title_zh": "单事件分析 · Sea 公布裕廊岛算力项目，实际供给取决于建设交付",
+      "uncertainties_zh": [
+        "施工、投运及对外服务范围仍有不确定性。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "樟宜机场披露订票数据外泄，航班正常。Sea 公布裕廊岛算力投资意向。机会证据不足。",
+  "status": "partial"
+}
