@@ -1,0 +1,83 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-16.md",
+  "date": "2026-12-16",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "instarem-refunds-during-suspension",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspended-refunds-6717466"
+        }
+      ],
+      "summary": "据 CNA 报道，Instarem 通知客户已开始处理退款，支付与卡服务仍暂停。受访用户表示，通知不足让他们难以安排备用支付方式。",
+      "title": "Instarem 开始退款，支付与卡服务恢复时间仍不明确"
+    }
+  ],
+  "generated_at": "2026-12-16T07:56:44.134198+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "近 7 个有效日内，iChange 案例记录了钱包及汇款先恢复、卡服务仍待恢复。本轮是另一家机构的独立事件，新增暂停期间先安排退款的实例。30 日与可用的 77 日记录缺少统一的停运统计。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "部分客户确认收到退款。公司此前称客户资金未受损。"
+      ],
+      "event_ids": [
+        "instarem-refunds-during-suspension"
+      ],
+      "evidence": [
+        {
+          "event_id": "instarem-refunds-during-suspension",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspended-refunds-6717466"
+        }
+      ],
+      "id": "theme_4b7df8a917ca501e",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "Amaze 持卡人",
+            "支付机构客服与运营团队"
+          ],
+          "cause_zh": "公司已启动退款，受访用户仍无法使用卡服务。",
+          "confidence": "medium",
+          "effect_zh": "旅行与跨境付款需要备用安排。",
+          "evidence_event_ids": [
+            "instarem-refunds-during-suspension"
+          ],
+          "mechanism_zh": "推断：退款进度与服务恢复进度分离，通知延迟可能增加客户安排替代支付和核对退款的成本。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "instarem-refunds-during-suspension"
+          ],
+          "problem_zh": "客户需要按功能查询服务状态，并核对退款的来源与进度。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "Amaze 持卡人",
+            "支付机构客服与运营团队"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-16",
+      "score": 85,
+      "score_rationale_zh": "公司通知与客户采访提供了可核对的退款和停运进展，恢复安排仍不明确。",
+      "thesis_zh": "据 CNA 报道，Instarem 通知客户已开始处理退款，支付与卡服务仍暂停。受访用户表示，通知不足让他们难以安排备用支付方式。",
+      "title_zh": "单事件分析 · Instarem 开始退款，支付与卡服务恢复时间仍不明确",
+      "uncertainties_zh": [
+        "事件原因、恢复时间与用户样本的代表性待确认。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "Instarem 启动退款，支付服务仍暂停。现有证据不足以提出机会假设。",
+  "status": "partial"
+}
