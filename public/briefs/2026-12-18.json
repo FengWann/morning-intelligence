@@ -1,0 +1,86 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-18.md",
+  "date": "2026-12-18",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-nov-nodx-sector-divergence",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676"
+        }
+      ],
+      "summary": "据 CNA 转述 EnterpriseSG 数据，11 月非石油国内出口同比增长 28.3%，较 10 月的 79.8% 放缓。电子出口同比增长 149.2%，非电子出口同比下降 10.2%。",
+      "title": "新加坡电子出口增幅扩大，非电子出口转跌"
+    }
+  ],
+  "generated_at": "2026-12-18T07:59:10.574410+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "近 30 个有效日内，11 月 25 日简报已关注 AI 相关增长的集中程度。本轮新增 11 月分项数据，电子增速由 73.7% 升至 149.2%，非电子由增长转为下降。最近 7 日和可用的 79 个有效日记录不足以据此判定长期趋势。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "单月同比变化可能受基期和交付节奏影响。"
+      ],
+      "event_ids": [
+        "sg-nov-nodx-sector-divergence"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-nov-nodx-sector-divergence",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676"
+        }
+      ],
+      "id": "theme_3c7a1e9d5b604f82",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "电子制造商",
+            "非电子出口商",
+            "供应链规划团队"
+          ],
+          "cause_zh": "官方统计显示电子与非电子出口走势分化。",
+          "confidence": "medium",
+          "effect_zh": "企业需按产品线重新核对订单与产能预测。",
+          "evidence_event_ids": [
+            "sg-nov-nodx-sector-divergence"
+          ],
+          "mechanism_zh": "推断：若订单结构持续分化，供应商的产能、库存和物流需求也可能分化。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business",
+        "AI/Technology"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-nov-nodx-sector-divergence"
+          ],
+          "problem_zh": "总出口增速难以反映各产品线的实际订单强弱。",
+          "type": "market",
+          "who_has_it_zh": [
+            "电子制造商",
+            "非电子出口商",
+            "供应链规划团队"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-18",
+      "score": 88,
+      "score_rationale_zh": "分项统计可以核对，且与本地企业的运营计划直接相关。持续性仍待后续数据。",
+      "thesis_zh": "据 CNA 转述 EnterpriseSG 数据，11 月非石油国内出口同比增长 28.3%，较 10 月的 79.8% 放缓。电子出口同比增长 149.2%，非电子出口同比下降 10.2%。",
+      "title_zh": "单事件分析 · 新加坡电子出口增幅扩大，非电子出口转跌",
+      "uncertainties_zh": [
+        "后续订单持续性与 AI 需求的独立贡献尚未量化。数字均来自同一统计发布。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新加坡电子出口增幅扩大，非电子出口转跌。暂无足够证据提出机会假设。",
+  "status": "complete"
+}
