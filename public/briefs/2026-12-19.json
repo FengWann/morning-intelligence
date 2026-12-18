@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-19.md",
+  "date": "2026-12-19",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "instarem-consumer-closure",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+        }
+      ],
+      "summary": "据 CNA 转述，Instarem 将于 2027 年 1 月 31 日关闭消费业务，包括 Amaze 旅行卡和汇款服务。母公司 Nium 承诺全额退还余额，并将未用积分折现退款。",
+      "title": "Instarem 确定退出消费支付业务，客户需安排迁移"
+    }
+  ],
+  "generated_at": "2026-12-19T07:59:04.058839+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "turning",
+      "change_summary_zh": "近 7 个有效日中，12 月 16 日记录的是服务暂停和启动退款。本轮新增明确退出日期与积分退款承诺。30 日和可用的 80 个有效日缺少同口径数据，无法判断行业退出趋势。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "公司称年内已评估关闭消费业务，事件发生在前并不足以证明它导致退出。"
+      ],
+      "event_ids": [
+        "instarem-consumer-closure"
+      ],
+      "evidence": [
+        {
+          "event_id": "instarem-consumer-closure",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-consumer-business-shut-down-6725231"
+        }
+      ],
+      "id": "theme_4b7df8a917ca501e",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "消费客户",
+            "企业客户",
+            "支付与客服团队"
+          ],
+          "cause_zh": "公司公布消费业务关闭安排，企业客户另行迁移。",
+          "confidence": "medium",
+          "effect_zh": "客户需确认退款、积分以及后续支付安排。",
+          "evidence_event_ids": [
+            "instarem-consumer-closure"
+          ],
+          "mechanism_zh": "推断：退出把临时备用支付需求转变为长期替换需求，并使退款核对与客户迁移成为主要运营任务。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "instarem-consumer-closure"
+          ],
+          "problem_zh": "停运后的退出流程需要让客户查询余额、积分退款及迁移状态。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "消费客户",
+            "企业客户",
+            "支付与客服团队"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-19",
+      "score": 87,
+      "score_rationale_zh": "明确日期与退款范围构成实质更新，客户影响具体，执行结果尚待核对。",
+      "thesis_zh": "据 CNA 转述，Instarem 将于 2027 年 1 月 31 日关闭消费业务，包括 Amaze 旅行卡和汇款服务。母公司 Nium 承诺全额退还余额，并将未用积分折现退款。",
+      "title_zh": "单事件分析 · Instarem 确定退出消费支付业务，客户需安排迁移",
+      "uncertainties_zh": [
+        "实际退款完成率及客户迁移结果待确认。公告转述按一条证据链处理。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "Instarem 公布消费业务退出日期和退款安排。机会证据不足。",
+  "status": "partial"
+}
