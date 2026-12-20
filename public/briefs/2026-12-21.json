@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-21.md",
+  "date": "2026-12-21",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "yotpo-ikea-sg-scope-disclosure",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+        }
+      ],
+      "summary": "据 CNA 报道，宜家新加坡确认获悉客户资料涉及 Yotpo 数据事件。Robinsons 和 Beyond The Vines 此前也通报了涉及同一服务商的事件。",
+      "title": "宜家新加坡披露 Yotpo 数据事件影响，共用供应商增加通知协调需求"
+    }
+  ],
+  "generated_at": "2026-12-21T07:58:35.101762+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "最近 7 个有效日内，12 月 17 日简报已关注零售商依赖外部服务商确认影响。本轮新增宜家作为受影响商户的披露。涉及 Yotpo 的商户通报按同一供应商事件处理。30 日和可用的 82 个有效日缺乏同口径的披露时滞和事故频率序列。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "新增一家商户披露只能说明已知影响范围扩大，无法据此衡量事故发生率。"
+      ],
+      "event_ids": [
+        "yotpo-ikea-sg-scope-disclosure"
+      ],
+      "evidence": [
+        {
+          "event_id": "yotpo-ikea-sg-scope-disclosure",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+        }
+      ],
+      "id": "theme_c92d17604ae83b51",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "使用该服务商的零售商",
+            "服务商",
+            "受影响客户"
+          ],
+          "cause_zh": "多家商户披露涉及同一服务商的客户资料事件。",
+          "confidence": "medium",
+          "effect_zh": "协调工作可能增加，通知时点和影响说明可能因商户而异。",
+          "evidence_event_ids": [
+            "yotpo-ikea-sg-scope-disclosure"
+          ],
+          "mechanism_zh": "推断：共用供应商需向每家商户分别核实资料范围，商户再据此通知对应客户。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "yotpo-ikea-sg-scope-disclosure"
+          ],
+          "problem_zh": "商户需要及时获得按客户和资料类别划分的影响清单。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "使用该服务商的零售商",
+            "服务商",
+            "受影响客户"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-21",
+      "score": 86,
+      "score_rationale_zh": "新增商户披露与供应商协作问题直接相关，完整影响范围仍待核实。",
+      "thesis_zh": "据 CNA 报道，宜家新加坡确认获悉客户资料涉及 Yotpo 数据事件。Robinsons 和 Beyond The Vines 此前也通报了涉及同一服务商的事件。",
+      "title_zh": "单事件分析 · 宜家新加坡披露 Yotpo 数据事件影响，共用供应商增加通知协调需求",
+      "uncertainties_zh": [
+        "完整受影响人数及各商户实际通知时点仍待确认。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "宜家新加坡披露 Yotpo 数据事件影响。现有证据不足以提出机会假设。",
+  "status": "partial"
+}
