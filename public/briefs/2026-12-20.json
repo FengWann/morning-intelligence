@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-20.md",
+  "date": "2026-12-20",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "seedly-bank-data-notification",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+        }
+      ],
+      "summary": "据 CNA 的公开摘要，Seedly 披露部分用户的银行账户资料与交易记录受影响，已通知个人资料保护委员会，并在与相关银行及保险机构协调。",
+      "title": "Seedly 数据事件涉及部分用户的银行资料与交易记录"
+    }
+  ],
+  "generated_at": "2026-12-20T08:00:13.060813+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "近 7 个有效日内，12 月 17 日简报记录了商户与供应商核实资料影响的案例。本轮新增金融平台与银行、保险机构的协调实例。30 日和可用的 81 日记录缺少同口径数据支持频率判断。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "公开摘要只提及部分用户，未披露资金损失。"
+      ],
+      "event_ids": [
+        "seedly-bank-data-notification"
+      ],
+      "evidence": [
+        {
+          "event_id": "seedly-bank-data-notification",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+        }
+      ],
+      "id": "theme_173bea9c482751d0",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "受影响用户",
+            "金融平台",
+            "银行及保险机构"
+          ],
+          "cause_zh": "受影响的资料涉及用户在平台以外的金融关系。",
+          "confidence": "medium",
+          "effect_zh": "用户需要准确的个别影响说明。",
+          "evidence_event_ids": [
+            "seedly-bank-data-notification"
+          ],
+          "mechanism_zh": "推断：平台与相关机构协调，可帮助核对受影响资料及通知对象。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "seedly-bank-data-notification"
+          ],
+          "problem_zh": "涉及多家机构时，用户需要明确由谁确认资料影响及后续处理。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "受影响用户",
+            "金融平台",
+            "银行及保险机构"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-20",
+      "score": 80,
+      "score_rationale_zh": "协调对象及资料类别具体，完整影响范围尚无充分证据。",
+      "thesis_zh": "据 CNA 的公开摘要，Seedly 披露部分用户的银行账户资料与交易记录受影响，已通知个人资料保护委员会，并在与相关银行及保险机构协调。",
+      "title_zh": "单事件分析 · Seedly 数据事件涉及部分用户的银行资料与交易记录",
+      "uncertainties_zh": [
+        "本期依据单条公开报道摘要，受影响人数、资料范围与后续措施待核实。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "Seedly 数据事件涉及部分用户的银行资料与交易记录。本期仅收录可追溯的事件分析，机会证据不足。",
+  "status": "partial"
+}
