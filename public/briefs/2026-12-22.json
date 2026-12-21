@@ -1,0 +1,106 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-22.md",
+  "date": "2026-12-22",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "us-chip-entity-list-sg",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841"
+        }
+      ],
+      "summary": "美方实体清单新增新加坡企业",
+      "title": "美方实体清单新增新加坡企业"
+    },
+    {
+      "confidence": "medium",
+      "id": "sg-megaspeed-inspector",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741"
+        }
+      ],
+      "summary": "新加坡委任调查员审查企业事务",
+      "title": "新加坡委任调查员审查企业事务"
+    }
+  ],
+  "generated_at": "2026-12-22T07:57:51.418618+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "12 月 2 日简报关注可信数据中心标准的合作信号。本轮新闻新增美国列名的本地范围及新加坡调查委任，分别来自不同监管程序。近期及较长窗口缺少可比数据支持执法加速判断。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "美国列名所述风险及新加坡调查启动均无法单独证明涉事企业违法。"
+      ],
+      "event_ids": [
+        "us-chip-entity-list-sg",
+        "sg-megaspeed-inspector"
+      ],
+      "evidence": [
+        {
+          "event_id": "us-chip-entity-list-sg",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/us-chips-restrictions-singapore-companies-6728841"
+        },
+        {
+          "event_id": "sg-megaspeed-inspector",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741"
+        }
+      ],
+      "id": "theme_5e1a9c3d7b204f68",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "芯片供应商",
+            "云服务商",
+            "贸易合规团队"
+          ],
+          "cause_zh": "美国列名限制和新加坡本地调查涉及部分相关实体。",
+          "confidence": "medium",
+          "effect_zh": "受影响交易可能面临更长的审查周期。",
+          "evidence_event_ids": [
+            "us-chip-entity-list-sg",
+            "sg-megaspeed-inspector"
+          ],
+          "mechanism_zh": "推断：供应商需要核对直接交易方和合规记录，本地调查则另行核实企业活动。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business",
+        "Politics"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "us-chip-entity-list-sg",
+            "sg-megaspeed-inspector"
+          ],
+          "problem_zh": "企业需把公开列名与内部客户及合同资料准确匹配，并区分适用监管程序。",
+          "type": "regulatory",
+          "who_has_it_zh": [
+            "芯片供应商",
+            "云服务商",
+            "贸易合规团队"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-22",
+      "score": 87,
+      "score_rationale_zh": "两项监管动作的对象具体，本地相关性高，企业层面的最终结论仍待核实。",
+      "thesis_zh": "据 CNA 报道，美国将 13 家在新加坡的企业加入实体清单。新加坡财政部另委任调查员审查 Megaspeed 与另外三家公司。",
+      "title_zh": "新加坡芯片合规进入具体企业审查阶段，美方列名与本地调查并行",
+      "uncertainties_zh": [
+        "单一媒体来源警告：当前依据 CNA 对不同监管部门的转述。调查结论与实际交易影响待确认。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "美国实体清单列名与新加坡企业调查同步受到关注。机会证据不足。",
+  "status": "partial"
+}
