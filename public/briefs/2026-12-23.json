@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-23.md",
+  "date": "2026-12-23",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "rts-link-standard-fares",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/johor-bahru-singapore-rts-link-6731496"
+        }
+      ],
+      "summary": "据 CNA 转述运营方公告，标准单程票从新加坡出发为 9 新元，从新山出发为 9 林吉特，按出发地货币计价。",
+      "title": "新柔捷运公布双向票价，跨境通勤成本可以开始估算"
+    }
+  ],
+  "generated_at": "2026-12-23T08:00:00.797949+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "近 30 个有效日的 12 月 3 日简报关注兀兰北站准备情况。本轮新增正式标准票价。近 7 日和可用的 84 个有效日仍缺乏载客数据来测量实际通勤变化。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "目前公布的是标准票价，票价本身无法预测客流。"
+      ],
+      "event_ids": [
+        "rts-link-standard-fares"
+      ],
+      "evidence": [
+        {
+          "event_id": "rts-link-standard-fares",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/johor-bahru-singapore-rts-link-6731496"
+        }
+      ],
+      "id": "theme_7135fae82c60b49d",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "跨境通勤者",
+            "雇主",
+            "接驳运营商"
+          ],
+          "cause_zh": "两个出发方向有各自的标准票价。",
+          "confidence": "medium",
+          "effect_zh": "实际采用率取决于门到门成本与可靠性。",
+          "evidence_event_ids": [
+            "rts-link-standard-fares"
+          ],
+          "mechanism_zh": "推断：通勤者可结合往返票价、换乘和边检时间比较交通方式，雇主也可据此估算通勤补贴。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "rts-link-standard-fares"
+          ],
+          "problem_zh": "跨境通勤者需要把双向票价、接驳支出和时间放在同一口径比较。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "跨境通勤者",
+            "雇主",
+            "接驳运营商"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-23",
+      "score": 86,
+      "score_rationale_zh": "正式报价是可核对的运营进展，实际通勤收益尚待实测。",
+      "thesis_zh": "据 CNA 转述运营方公告，标准单程票从新加坡出发为 9 新元，从新山出发为 9 林吉特，按出发地货币计价。",
+      "title_zh": "单事件分析 · 新柔捷运公布双向票价，跨境通勤成本可以开始估算",
+      "uncertainties_zh": [
+        "实际换乘及过关时间有待载客后观察。票价依据同一运营方公告。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新柔捷运公布双向票价。GDELT 限流，机会雷达证据不足。",
+  "status": "partial"
+}
