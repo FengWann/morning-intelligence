@@ -1,0 +1,105 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-24.md",
+  "date": "2026-12-24",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-csa-heightened-alert",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+        }
+      ],
+      "summary": "CSA 提高网络威胁警戒",
+      "title": "CSA 提高网络威胁警戒"
+    },
+    {
+      "confidence": "medium",
+      "id": "sg-pdpc-enforcement-stepup",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/pdpc-step-up-enforcement-protect-personal-data-6733296"
+        }
+      ],
+      "summary": "PDPC 宣布加强执法",
+      "title": "PDPC 宣布加强执法"
+    }
+  ],
+  "generated_at": "2026-12-24T08:06:14.220419+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "turning",
+      "change_summary_zh": "12 月 21 日简报记录了共用供应商事件新增受影响商户。本轮变化是两家机构分别启动预警和加强执法。近 7、30 和可用长窗口缺乏同口径攻击趋势数据。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "两项公告均未提供可用于判断全行业事故发生率的统一统计。"
+      ],
+      "event_ids": [
+        "sg-csa-heightened-alert",
+        "sg-pdpc-enforcement-stepup"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-csa-heightened-alert",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+        },
+        {
+          "event_id": "sg-pdpc-enforcement-stepup",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/pdpc-step-up-enforcement-protect-personal-data-6733296"
+        }
+      ],
+      "id": "theme_c92d17604ae83b51",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "持有客户资料的机构",
+            "关键基础设施运营方",
+            "资料主体"
+          ],
+          "cause_zh": "据 CNA 分别转述，CSA 提高全国网络威胁警戒级别，PDPC 表示将加强对未履行数据保护义务的机构执法。",
+          "confidence": "medium",
+          "effect_zh": "机构可能提前安排整改和核查。",
+          "evidence_event_ids": [
+            "sg-csa-heightened-alert",
+            "sg-pdpc-enforcement-stepup"
+          ],
+          "mechanism_zh": "推断：警戒升级提高防护工作的紧迫性，执法预告促使机构检查资料保留和保护措施。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-csa-heightened-alert",
+            "sg-pdpc-enforcement-stepup"
+          ],
+          "problem_zh": "机构需要按业务梳理所持客户资料与防护缺口，并跟踪整改。",
+          "type": "regulatory",
+          "who_has_it_zh": [
+            "持有客户资料的机构",
+            "关键基础设施运营方",
+            "资料主体"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-24",
+      "score": 88,
+      "score_rationale_zh": "两项监管动作明确且直接影响本地运营，执行效果尚未知。",
+      "thesis_zh": "据 CNA 分别转述，CSA 提高全国网络威胁警戒级别，PDPC 表示将加强对未履行数据保护义务的机构执法。",
+      "title_zh": "新加坡提高网络威胁警戒，数据保护执法同步加强",
+      "uncertainties_zh": [
+        "后续执法范围、机构整改速度和成效待确认。两项动作来自不同机构，经同一媒体转述。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新加坡提高网络威胁警戒，PDPC 宣布加强执法。GDELT 限流，暂无足够证据提出机会假设。",
+  "status": "partial"
+}
