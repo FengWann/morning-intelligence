@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-26.md",
+  "date": "2026-12-26",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-accessible-point-to-point-friction",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531"
+        }
+      ],
+      "summary": "CNA 采访的残障乘客提及车费、应用无障碍体验及司机配合等障碍。报道引用的政府报告已指出点对点交通满意度下降。",
+      "title": "新加坡无障碍点对点出行仍受预约与上车环节制约"
+    }
+  ],
+  "generated_at": "2026-12-26T08:05:03.660373+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "30 个有效日的公开背景包括 12 月 3 日披露的满意度结果。本轮新增乘客对实际预约体验的描述。最近 7 日与可用的 87 个有效日缺少可比的取消和完成率序列，无法判断变化速度。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "个别访谈不能说明所有平台或司机的表现。"
+      ],
+      "event_ids": [
+        "sg-accessible-point-to-point-friction"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-accessible-point-to-point-friction",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531"
+        }
+      ],
+      "id": "theme_4c30fab61598e2d7",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "残障乘客",
+            "网约车平台",
+            "司机"
+          ],
+          "cause_zh": "受访乘客描述预约与上车难点。",
+          "confidence": "medium",
+          "effect_zh": "乘客可能需要重复预约并延长等待。",
+          "evidence_event_ids": [
+            "sg-accessible-point-to-point-friction"
+          ],
+          "mechanism_zh": "推断：若车辆或司机在接单时无法确认乘客的无障碍需求，可能在接驾阶段才发现服务无法完成。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-accessible-point-to-point-friction"
+          ],
+          "problem_zh": "平台和乘客需要在接单前确认无障碍服务能否提供。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "残障乘客",
+            "网约车平台",
+            "司机"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-26",
+      "score": 80,
+      "score_rationale_zh": "乘客访谈提供了具体流程信号，代表性和规模仍待验证。",
+      "thesis_zh": "CNA 采访的残障乘客提及车费、应用无障碍体验及司机配合等障碍。报道引用的政府报告已指出点对点交通满意度下降。",
+      "title_zh": "单事件分析 · 新加坡无障碍点对点出行仍受预约与上车环节制约",
+      "uncertainties_zh": [
+        "取消率、等待时间及各原因的相对贡献未获核实。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "残障乘客采访补充了点对点出行的流程障碍。GDELT 限流，暂无机会假设。",
+  "status": "partial"
+}
