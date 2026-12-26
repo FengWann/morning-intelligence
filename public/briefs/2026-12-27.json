@@ -1,0 +1,84 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-27.md",
+  "date": "2026-12-27",
+  "events": [
+    {
+      "confidence": "high",
+      "id": "east-mrt-three-stations-open",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/bedok-south-xilin-sungei-bedok-mrt-stations-open-6737281"
+        }
+      ],
+      "summary": "CNA 报道，Bedok South、Xilin 和 Sungei Bedok 于 12 月 26 日中午开始载客。Sungei Bedok 连接汤申—东海岸线与滨海市区线。",
+      "title": "新加坡东部三座地铁站开始载客，两条线路新增换乘点"
+    }
+  ],
+  "generated_at": "2026-12-27T07:57:22.727929+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "turning",
+      "change_summary_zh": "此前公布的是开通计划，本轮确认实际载客。最近 7、30 与可用的 88 个有效日尚无开通后的客流和通勤时间序列。",
+      "confidence": "high",
+      "counter_evidence_zh": [
+        "开通首日的乘客反馈无法代表平日通勤体验。"
+      ],
+      "event_ids": [
+        "east-mrt-three-stations-open"
+      ],
+      "evidence": [
+        {
+          "event_id": "east-mrt-three-stations-open",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/bedok-south-xilin-sungei-bedok-mrt-stations-open-6737281"
+        }
+      ],
+      "id": "theme_4e89f2b136cda507",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "东部居民",
+            "樟宜商业园通勤者",
+            "公交运营方"
+          ],
+          "cause_zh": "两条线路新增直接换乘点。",
+          "confidence": "medium",
+          "effect_zh": "乘客可按实际出行时段重新比较路线。",
+          "evidence_event_ids": [
+            "east-mrt-three-stations-open"
+          ],
+          "mechanism_zh": "推断：部分行程可改走新换乘站，门到门收益取决于步行、候车和接驳时间。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "east-mrt-three-stations-open"
+          ],
+          "problem_zh": "乘客和运营方需要核对新旧路线在不同时段的实际耗时。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "东部居民",
+            "樟宜商业园通勤者",
+            "公交运营方"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-27",
+      "score": 84,
+      "score_rationale_zh": "载客时间与换乘关系明确，运营效果仍缺实测数据。",
+      "thesis_zh": "CNA 报道，Bedok South、Xilin 和 Sungei Bedok 于 12 月 26 日中午开始载客。Sungei Bedok 连接汤申—东海岸线与滨海市区线。",
+      "title_zh": "单事件分析 · 新加坡东部三座地铁站开始载客，两条线路新增换乘点",
+      "uncertainties_zh": [
+        "工作日客流和实际节省的时间仍待观察。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新加坡东部三座地铁站开始载客。GDELT 限流，机会雷达暂无足够证据。",
+  "status": "partial"
+}
