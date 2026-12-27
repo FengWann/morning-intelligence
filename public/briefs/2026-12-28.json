@@ -1,0 +1,83 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-28.md",
+  "date": "2026-12-28",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "maybank-sg-transfer-disclosure",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+        }
+      ],
+      "summary": "据 CNA 引述银行披露，约 1160 名客户受到事件影响，其中 138 人涉及未经授权转账，金额共 22.7 万新元。网上银行访问自 12 月 25 日起受限。",
+      "title": "马银行新加坡披露未经授权转账，网上银行访问受限"
+    }
+  ],
+  "generated_at": "2026-12-28T07:59:24.602548+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "insufficient_history",
+      "change_summary_zh": "近期简报涉及金融机构的服务暂停和退款。本轮新增本地银行披露的未经授权转账金额与人数。7 日、30 日与可用的 89 个有效日没有同口径的银行损失序列。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "银行披露的受影响人数大于实际涉及未经授权转账的人数。"
+      ],
+      "event_ids": [
+        "maybank-sg-transfer-disclosure"
+      ],
+      "evidence": [
+        {
+          "event_id": "maybank-sg-transfer-disclosure",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+        }
+      ],
+      "id": "theme_b28c4160d9ea573f",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "银行客户",
+            "银行客服与运营团队"
+          ],
+          "cause_zh": "银行披露部分客户遭遇未经授权转账，且网上银行访问受限。",
+          "confidence": "medium",
+          "effect_zh": "交易核对与恢复进度成为客户服务重点。",
+          "evidence_event_ids": [
+            "maybank-sg-transfer-disclosure"
+          ],
+          "mechanism_zh": "推断：访问受限期间，客户可能需要通过其他官方渠道核对交易和查询处理进度。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "maybank-sg-transfer-disclosure"
+          ],
+          "problem_zh": "客户需要分别核实账户影响、交易复核和服务恢复状态。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "银行客户",
+            "银行客服与运营团队"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-28",
+      "score": 88,
+      "score_rationale_zh": "披露的转账金额及服务影响具体，最终处置仍待确认。",
+      "thesis_zh": "据 CNA 引述银行披露，约 1160 名客户受到事件影响，其中 138 人涉及未经授权转账，金额共 22.7 万新元。网上银行访问自 12 月 25 日起受限。",
+      "title_zh": "单事件分析 · 马银行新加坡披露未经授权转账，网上银行访问受限",
+      "uncertainties_zh": [
+        "最终损失和恢复时间未在本期核实。证据源头为同一银行披露。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "马银行新加坡披露未经授权转账。GDELT 限流，暂无机会假设。",
+  "status": "partial"
+}
