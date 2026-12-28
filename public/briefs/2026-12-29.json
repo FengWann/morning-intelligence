@@ -1,0 +1,85 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-29.md",
+  "date": "2026-12-29",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "megaspeed-formally-charged",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+        }
+      ],
+      "summary": "据 CNA 报道，新加坡云计算公司 Megaspeed International 于 12 月 28 日被控涉及处理涉嫌犯罪所得的罪行。",
+      "title": "Megaspeed 已被起诉，本地调查进入刑事程序"
+    }
+  ],
+  "generated_at": "2026-12-29T07:57:05.763248+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "近 7 个有效日的 12 月 22 日简报记录本地调查委任。本轮新增正式起诉这一程序节点。过去 30 与 90 个有效日的相关案例口径不同，不能据此衡量执法加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "起诉阶段的指控仍待法院审理。"
+      ],
+      "event_ids": [
+        "megaspeed-formally-charged"
+      ],
+      "evidence": [
+        {
+          "event_id": "megaspeed-formally-charged",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
+        }
+      ],
+      "id": "theme_5e1a9c3d7b204f68",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "云服务采购方",
+            "芯片供应商",
+            "贸易合规团队"
+          ],
+          "cause_zh": "本地监管调查后出现正式起诉。",
+          "confidence": "medium",
+          "effect_zh": "部分业务审批可能需要补充尽调。",
+          "evidence_event_ids": [
+            "megaspeed-formally-charged"
+          ],
+          "mechanism_zh": "推断：交易方可能更新对手方风险记录，并复核合同与待履行订单。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "megaspeed-formally-charged"
+          ],
+          "problem_zh": "合规团队需区分调查、起诉和裁决，并映射到实际合同。",
+          "type": "regulatory",
+          "who_has_it_zh": [
+            "云服务采购方",
+            "芯片供应商",
+            "贸易合规团队"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-29",
+      "score": 86,
+      "score_rationale_zh": "正式起诉是可核对的程序变化，商业影响尚待后续资料。",
+      "thesis_zh": "据 CNA 报道，新加坡云计算公司 Megaspeed International 于 12 月 28 日被控涉及处理涉嫌犯罪所得的罪行。",
+      "title_zh": "单事件分析 · Megaspeed 已被起诉，本地调查进入刑事程序",
+      "uncertainties_zh": [
+        "单一来源警告：本期依据 CNA 报道，案件结果和实际交易影响未知。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "Megaspeed 已被起诉。GDELT 限流，暂无足够证据提出机会假设。",
+  "status": "partial"
+}
