@@ -1,0 +1,105 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-30.md",
+  "date": "2026-12-30",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "sg-pools-verification-disclosure",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+        }
+      ],
+      "summary": "Singapore Pools 披露身份核验系统事件",
+      "title": "Singapore Pools 披露身份核验系统事件"
+    },
+    {
+      "confidence": "medium",
+      "id": "endowus-provider-disclosure",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+        }
+      ],
+      "summary": "Endowus 通知客户第三方资料事件",
+      "title": "Endowus 通知客户第三方资料事件"
+    }
+  ],
+  "generated_at": "2026-12-30T08:05:35.769958+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "近 7 个有效日已有医疗行政系统的资料范围披露。与近 30 和 90 个有效日内的零售供应商披露相比，本轮新增开户身份核验和经纪账户资料的案例。分别按两项机构披露计入，无法据此推断事件频率上升。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "资料披露本身无法证明已发生资金损失，两家公司涉及的字段也不同。"
+      ],
+      "event_ids": [
+        "sg-pools-verification-disclosure",
+        "endowus-provider-disclosure"
+      ],
+      "evidence": [
+        {
+          "event_id": "sg-pools-verification-disclosure",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+        },
+        {
+          "event_id": "endowus-provider-disclosure",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586"
+        }
+      ],
+      "id": "theme_c92d17604ae83b51",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "账户运营方",
+            "服务商",
+            "受影响客户"
+          ],
+          "cause_zh": "两家公司披露了涉及不同业务系统的客户资料类别。",
+          "confidence": "medium",
+          "effect_zh": "客户通知和资料保留核查可能需要多个团队协作。",
+          "evidence_event_ids": [
+            "sg-pools-verification-disclosure",
+            "endowus-provider-disclosure"
+          ],
+          "mechanism_zh": "推断：机构需把不同系统保存的资料类别映射到对应客户，才能准确说明影响并提供核实渠道。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "sg-pools-verification-disclosure",
+            "endowus-provider-disclosure"
+          ],
+          "problem_zh": "运营方需要按系统核实保留字段、受影响客户范围和通知渠道。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "账户运营方",
+            "服务商",
+            "受影响客户"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-30",
+      "score": 86,
+      "score_rationale_zh": "两个具体业务场景提供了可追溯证据，后续影响仍未核实。",
+      "thesis_zh": "据 CNA 转述，Singapore Pools 称约 49.4 万名用户的资料涉及身份核验系统事件。Endowus 通知客户，第三方事件涉及姓名、电邮及经纪账户号码等资料。",
+      "title_zh": "两起客户资料披露凸显开户与服务商系统的资料管理问题",
+      "uncertainties_zh": [
+        "完整影响范围与后续处置仍待确认。目前依据同一媒体报道的两家公司各自披露。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "Singapore Pools 与 Endowus 分别披露客户资料事件。GDELT 限流，机会证据不足。",
+  "status": "partial"
+}
