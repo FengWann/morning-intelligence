@@ -1,0 +1,104 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2026-12-31.md",
+  "date": "2026-12-31",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "evt_ac87bd1e067c7f7d",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+        }
+      ],
+      "summary": "监管机构说明 Maybank Singapore 未授权交易涉及身份验证缺口",
+      "title": "监管机构说明 Maybank Singapore 未授权交易涉及身份验证缺口"
+    },
+    {
+      "confidence": "medium",
+      "id": "evt_e3d0a28c6d37e035",
+      "sources": [
+        {
+          "name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296"
+        }
+      ],
+      "summary": "新加坡银行公会说明银行可能下调交易限额或暂停部分线上服务",
+      "title": "新加坡银行公会说明银行可能下调交易限额或暂停部分线上服务"
+    }
+  ],
+  "generated_at": "2026-12-31T08:06:41.625710+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "continuing",
+      "change_summary_zh": "近 7 个有效日已有资料事件的披露；本轮新增监管机构对实际未授权交易的说明，以及行业公会对临时措施的表态。近 30 个有效日已有单家金融机构分阶段恢复服务的案例；近 90 个有效日的公开简报可辅助回看，但部分私有档案只有运行状态，无法据此判断行业事件频率上升。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "监管机构表示，其他主要银行的检查未发现同类验证漏洞。银行公会描述的是可能采取的措施。"
+      ],
+      "event_ids": [
+        "evt_ac87bd1e067c7f7d",
+        "evt_e3d0a28c6d37e035"
+      ],
+      "evidence": [
+        {
+          "event_id": "evt_ac87bd1e067c7f7d",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+        },
+        {
+          "event_id": "evt_e3d0a28c6d37e035",
+          "source_name": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296"
+        }
+      ],
+      "id": "theme_733d65899b18ab8e",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "零售银行客户",
+            "小企业财务人员",
+            "银行运营与客服团队"
+          ],
+          "cause_zh": "监管机构指出一宗未授权交易事件涉及银行身份验证流程。",
+          "confidence": "medium",
+          "effect_zh": "若措施落地，客户可能需要调整付款时间或改用其他渠道。",
+          "evidence_event_ids": [
+            "evt_ac87bd1e067c7f7d",
+            "evt_e3d0a28c6d37e035"
+          ],
+          "mechanism_zh": "推断：临时下调限额可以限制单笔转出的金额；暂停相关线上服务也可能延后客户的正常付款。"
+        }
+      ],
+      "lanes": [
+        "Singapore/Asia",
+        "Business"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "evt_ac87bd1e067c7f7d",
+            "evt_e3d0a28c6d37e035"
+          ],
+          "problem_zh": "银行若临时改变线上交易限制，需要让客户及时了解适用范围和替代付款渠道。",
+          "type": "operational",
+          "who_has_it_zh": [
+            "银行运营团队",
+            "有时间敏感付款的客户"
+          ]
+        }
+      ],
+      "reporting_date": "2026-12-31",
+      "score": 79,
+      "score_rationale_zh": "具体交易事件与不同机构的公开声明支持该主题。媒体渠道单一，措施尚未确认落地，因此下调评分。",
+      "thesis_zh": "新加坡银行可能以临时限额或服务暂停控制线上交易风险。事实：CNA 分别报道了监管机构对 Maybank Singapore 事件的说明和新加坡银行公会的声明。归因：监管机构将未授权交易与该行身份验证流程的缺口联系起来；银行公会表示银行可能下调限额或暂停部分线上服务。",
+      "title_zh": "新加坡银行加固线上交易，客户可能遇到临时限额",
+      "uncertainties_zh": [
+        "两项声明均由 CNA 转述。各银行会否调整限额、覆盖哪些服务及持续多久仍不明确。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "新加坡银行公会称银行可能调整线上交易限额。GDELT 采集失败，本期为部分覆盖。暂无证据充分的机会假设。",
+  "status": "partial"
+}
