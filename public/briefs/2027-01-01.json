@@ -1,0 +1,105 @@
+{
+  "brief_url": "https://fengwann.github.io/morning-intelligence/briefs/2027-01-01.md",
+  "date": "2027-01-01",
+  "events": [
+    {
+      "confidence": "medium",
+      "id": "evt_cc3b413eff968142",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "BBC 报道美国提高对加拿大汽车的关税",
+      "title": "BBC 报道美国提高对加拿大汽车的关税"
+    },
+    {
+      "confidence": "medium",
+      "id": "evt_0f905fdc658d118d",
+      "sources": [
+        {
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "summary": "BBC 报道美国签署限制中国汽车进入美国市场的法案",
+      "title": "BBC 报道美国签署限制中国汽车进入美国市场的法案"
+    }
+  ],
+  "generated_at": "2027-01-01T08:01:04.529310+08:00",
+  "intelligence_themes": [
+    {
+      "change_state": "new",
+      "change_summary_zh": "近 7 个有效日的记录中未找到这两项措施。近 30 日记录包含福特科隆工厂生产退出计划，但涉及产地布局。近 90 日记录出现了其他美国关税提案与新加坡的回应。此次新增的是加拿大汽车税负和中国汽车准入两类具体变化。各按一项措施计入，现有记录不足以衡量加速。",
+      "confidence": "medium",
+      "counter_evidence_zh": [
+        "现有报道未提供实际销量、成交价或工厂迁移数据，无法确认企业已调整计划。"
+      ],
+      "event_ids": [
+        "evt_cc3b413eff968142",
+        "evt_0f905fdc658d118d"
+      ],
+      "evidence": [
+        {
+          "event_id": "evt_cc3b413eff968142",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "event_id": "evt_0f905fdc658d118d",
+          "source_name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "id": "theme_3784069350e2c49e",
+      "impact_chain": [
+        {
+          "affected_actors_zh": [
+            "汽车制造商",
+            "美国进口商与经销商",
+            "加拿大和中国供应商"
+          ],
+          "cause_zh": "BBC 分别报道关税上调与市场准入立法。",
+          "confidence": "medium",
+          "effect_zh": "企业可能调整车型组合、产地安排或订单计划，实际影响取决于实施细则。",
+          "evidence_event_ids": [
+            "evt_cc3b413eff968142",
+            "evt_0f905fdc658d118d"
+          ],
+          "mechanism_zh": "推断：关税可能增加合资格进口的成本，准入限制则可能使部分车型无法进口。进口商需要按车型、产地和规则逐一核查。"
+        }
+      ],
+      "lanes": [
+        "Politics",
+        "Business",
+        "Singapore/Asia"
+      ],
+      "problem_signals": [
+        {
+          "evidence_event_ids": [
+            "evt_cc3b413eff968142",
+            "evt_0f905fdc658d118d"
+          ],
+          "problem_zh": "跨境车企和进口商需要更新车型级的成本测算及准入判断。",
+          "type": "regulatory",
+          "who_has_it_zh": [
+            "汽车进口合规团队",
+            "采购与供应链团队"
+          ]
+        }
+      ],
+      "reporting_date": "2027-01-01",
+      "score": 79,
+      "score_rationale_zh": "两项不同政策工具均直接作用于汽车进口决策。来源渠道单一，细则与实际影响未核实，因此下调评分。",
+      "thesis_zh": "美国车企和进口商需要分别重算加拿大汽车的进口成本与中国汽车的准入资格。事实与归因：据 BBC 报道，美国提高了对加拿大汽车的关税，并签署了限制中国汽车进入美国市场的法案。",
+      "title_zh": "美国汽车进口同时面临成本和准入变化",
+      "uncertainties_zh": [
+        "单一来源警告：两项措施均依据 BBC 报道，尚无独立媒体或官方文本交叉核验。具体生效日期、车型范围及豁免细则有待确认。"
+      ]
+    }
+  ],
+  "opportunity_hypothesis": null,
+  "speech_text": "美国汽车进口面临成本与准入变化。GDELT 采集失败，本期为部分覆盖。机会证据暂不足。",
+  "status": "partial"
+}
